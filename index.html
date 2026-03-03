@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Explore Tanzania</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Explore Tanzania</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Discover the Beauty of Tanzania</h2>
+        <p>Wildlife, Mountains, Beaches and Adventure await you!</p>
+    </div>
+</section>
+
+<section class="destinations">
+    <h2>Top Destinations</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="images/serengeti.jpg" alt="Serengeti">
+            <h3>Serengeti</h3>
+            <p>Famous for wildlife and the Great Migration.</p>
+        </div>
+        <div class="card">
+            <img src="images/kilimanjaro.jpg" alt="kilimanjaro">
+            <h3>Mount Kilimanjaro</h3>
+            <p>The highest mountain in Africa.</p>
+        </div>
+        <div class="card">
+            <img src="images/zanzibar.jpg" alt="zanzibar">
+            <h3>Zanzibar</h3>
+            <p>Beautiful beaches and rich culture.</p>
+        </div>
+    </div>
+</section>
+<section class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-container">
+        <img src="images/kilimanjaro.jpg" alt="">
+        <img src="images/ngorongoro.jpg" alt="">
+        <img src="images/zanzibar.jpg" alt="">
+    </div>
+</section>
+
+<section class="slideshow">
+    <img class="slide active" src="images/serengeti.jpg">
+    <img class="slide" src="images/kilimanjaro.jpg">
+    <img class="slide" src="images/zanzibar.jpg">
+</section>
+
+<footer>
+    <p>© 2026 Explore Tanzania | All Rights Reserved</p>
+</footer>
+
+<script>
+let slides = document.querySelectorAll(".slide");
+let current = 0;
+
+function changeSlide() {
+    slides[current].classList.remove("active");
+    current = (current + 1) % slides.length;
+    slides[current].classList.add("active");
+}
+
+setInterval(changeSlide, 3000);
+</script>
+
+</body>
+</html>
